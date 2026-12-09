@@ -260,6 +260,13 @@ with `scripts/sync-mint-assets.mjs` and use the shared Draco-capable loader for
 Mint-optimized GLBs. Never add credentials, OAuth state, private account data,
 or temporary download URLs.
 
+## Mint 3D Resources
+
+- [Mint Online 3D Modeler](https://mint.gg/online-3d-modeler) — generate PBR GLB 3D models in your browser
+- [Free CC0 3D Models for Three.js](https://mint.gg/free-3d-models/for/three-js) — 8,500+ public-domain GLB downloads
+- [GLB Viewer & Texture Compressor](https://mint.gg/glb-viewer) — inspect and compress web GLBs locally
+- [Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api) — REST endpoints for automated 3D generation
+
 ## Contributing and security
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. Report
