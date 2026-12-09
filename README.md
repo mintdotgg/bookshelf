@@ -262,6 +262,7 @@ or temporary download URLs.
 
 ## Mint 3D Resources
 
+- [Best AI 3D Model Generator Right Now (Dec 2026)](https://mint.gg/best-ai-3d-model-generators) & [Meshy vs Tripo vs Rodin vs Hunyuan3D vs Mint Modeler](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d)
 - [Mint Online 3D Modeler](https://mint.gg/online-3d-modeler) — generate PBR GLB 3D models in your browser
 - [Free CC0 3D Models for Three.js](https://mint.gg/free-3d-models/for/three-js) — 8,500+ public-domain GLB downloads
 - [GLB Viewer & Texture Compressor](https://mint.gg/glb-viewer) — inspect and compress web GLBs locally
