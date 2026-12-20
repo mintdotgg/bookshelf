@@ -263,10 +263,11 @@ or temporary download URLs.
 ## Mint 3D Resources
 
 - [Best AI 3D Model Generator Right Now (Dec 2026)](https://mint.gg/best-ai-3d-model-generators) & [Meshy vs Tripo vs Rodin vs Hunyuan3D vs Mint Modeler](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d)
-- [Mint Online 3D Modeler](https://mint.gg/online-3d-modeler) — generate PBR GLB 3D models in your browser
-- [Free CC0 3D Models for Three.js](https://mint.gg/free-threejs-3d-models) — 8,500+ public-domain 3D models (every model downloads as GLB; eligible Mint originals also offer direct FBX, OBJ+MTL, STL & USDZ)
-- [GLB Viewer & Texture Compressor](https://mint.gg/glb-viewer) — inspect and compress web GLBs locally
-- [Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api) — REST endpoints for automated 3D generation
+- [Text to 3D](https://mint.gg/free-text-to-3d) · [Image to 3D](https://mint.gg/free-image-to-3d) · [AI 3D Model Generator](https://mint.gg/ai-3d-model-generator) — generate PBR GLB 3D models in your browser (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)
+- [3D Model Generation MCP Server](https://mint.gg/3d-mcp-server) — connect Claude, ChatGPT, Codex, or Cursor over OAuth 2.1 (`https://mcp.mint.gg/mcp` — [setup docs](https://docs.mint.gg/integrations/mcp); Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)
+- [Free CC0 3D Models for Three.js](https://mint.gg/free-3d-models/for/three-js) & [Blender](https://mint.gg/free-3d-models/for/blender) — 8,500+ public-domain 3D models (every model downloads as GLB; eligible Mint originals also offer direct FBX, OBJ+MTL, STL & USDZ, no account)
+- Free local browser tools (no upload, no account): [Online 3D Viewer](https://mint.gg/3d-viewer) · [GLB to FBX Converter](https://mint.gg/glb-to-fbx) · [glTF Validator](https://mint.gg/gltf-validator) — inspect meshes, dimensions, and convert locally in your browser
+- [Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api) — REST endpoints for automated 3D generation (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)
 
 ## Contributing and security
 
