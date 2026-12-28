@@ -269,6 +269,19 @@ or temporary download URLs.
 - Free local browser tools (no upload, no account): [3D viewer](https://mint.gg/3d-viewer) · [GLB Editor](https://mint.gg/glb-editor) · [GLB to FBX Converter](https://mint.gg/glb-to-fbx) · [glTF Validator](https://mint.gg/gltf-validator) · [Polygon Reducer](https://mint.gg/polygon-reducer) · [Best 3D Tools by Task](https://mint.gg/best-3d-tools) · [Game-Ready Assets Checklist](https://mint.gg/game-ready-assets) — inspect, edit, and convert meshes locally in your browser
 - [Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api) — REST endpoints for automated 3D generation (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)
 
+## Search free CC0 3D models from your AI assistant
+
+Building a Three.js scene like Side One and want free CC0 props without leaving your editor? [Connect Mint’s free 3D library](https://mcp.mint.gg/?utm_source=github.com&utm_medium=readme&utm_campaign=bookshelf_mcp#free-library) in Claude, Cursor, VS Code, or Codex with no Mint account or Credits.
+
+```sh
+claude mcp add --transport http --scope user mint-library https://mcp.mint.gg/mcp/library
+codex mcp add mint-library --url https://mcp.mint.gg/mcp/library
+```
+
+> Find three free CC0 wooden chairs in Mint's free library. Preview the one with the fewest triangles and give me its GLB download link. Use existing models only.
+
+For direct MCP clients, use Streamable HTTP (`POST`) at `https://mcp.mint.gg/mcp/library` (covers a subset of 700+ human-made and scanned CC0 models). Call `search_free_3d_models` with `{"query":"wooden chair","limit":3}`, then pass a returned `slug` to `show_free_3d_model` (`related` results are alternatives). Custom AI 3D generation uses `https://mcp.mint.gg/mcp` with a Mint account and paid Credits.
+
 ## Contributing and security
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. Report
